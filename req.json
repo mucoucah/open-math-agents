@@ -1,0 +1,1 @@
+{"id": "20261201-041428-2431050-28851", "base": "c0a4cf94aaa9a64621e583a58b4ba758c28ee91b", "file": "proofs/zz-ltscheck-noop-20261201.lean", "files": {"proofs/zz-ltscheck-noop-20261201.lean": "-- ltscheck no-op smoke 2026-12-01: not a catalog problem, lint must reject; no Lean run\ntheorem zz_noop : True := trivial\n"}, "created": "2026-12-01 04:14:28 CST"}
