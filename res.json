@@ -1,0 +1,9 @@
+{
+ "id": "20261202-151821-2772669-1851",
+ "status": "running",
+ "host": "DESKTOP-SMEVJ4K/WSL-Ubuntu",
+ "base": "c247f17657533e54bfc89cac2bb73b274e8ff969",
+ "file": "proofs/mo-56403.lean",
+ "started": "2026-12-02 15:21:42 CST",
+ "finished": null
+}
