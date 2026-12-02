@@ -1,0 +1,1 @@
+{"file": "proofs/ABC.abc.lean", "type": "proof", "problem": "ABC.abc", "ok": false, "kind": "open", "polarity": "proof", "theorem": "OMA.solution", "imports": "FormalConjectures.Wikipedia.ABC", "errors": ["forbidden: 'sorry'"], "target": "type_of% @ABC.abc", "decl": "ABC.abc", "verdict": "rejected", "reason": "lint: forbidden: 'sorry'", "log": ""}
