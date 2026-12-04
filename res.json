@@ -1,0 +1,17 @@
+{
+ "id": "20261128-153007-4146030-12909",
+ "status": "done",
+ "host": "DESKTOP-SMEVJ4K/WSL-Ubuntu",
+ "base": "7c0b1c9626710132362a9b7afcd903cc802b2e47",
+ "file": "proofs/Erdos5.erdos_5.variants.goldston_pintz_yildirim.lean",
+ "started": "2026-12-04 15:40:06 CST",
+ "finished": "2026-12-04 15:48:28 CST",
+ "rc": "1",
+ "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+ "fc": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+ "oma_head": "7c0b1c9626710132362a9b7afcd903cc802b2e47",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "axioms": null,
+ "log_tail": "ntifier `b0W`\nOMASubmission_1443361.lean:5331:67: error: linarith failed to find a contradiction\nq : ℕ\ninst✝ : NeZero q\nχ : DirichletCharacter ℂ q\nhχ : χ ≠ 1\nt c K P : ℝ\nhc : 0 < c\n_hc1 : c ≤ 1\nhK : 1 ≤ K\nhP : 1 ≤ P\nhr : ∀ (ψ : DirichletCharacter ℂ q) (s : ℂ), 1 ≤s sorry → ‖s‖ + 2 ≤ 4 * (|t| + 2) → ‖bE ψ s‖ ≤ K * P\nhd : ∀ (s : ℂ), 1 ≤s sorry → ‖s‖ + 2 ≤ 4 * (|t| + 2) → ‖deriv (DirichletCharacter.LFunction χ) s‖ ≤ K * P\nhsi : χ ^ 2 = 1 → c / P ≤ ‖DirichletCharacter.LFunction χ 1‖\nhK0 : 0 < K\nhP0 : 0 < P\nhhc : 0 < K + K / c\nhKP : 1 ≤ K * P\nhn0 : ‖1 + I * ↑t‖ + 2 ≤ 4 * (|t| + 2)\nhn1 : ‖1‖ + 2 ≤ 4 * (|t| + 2)\nhsmall : ¬(χ ^ 2 = 1 ∧ |t| ≤ c / (2 * K * P ^ 2))\nδ : ℝ\nhδ : 0 < δ\nhδ1 : δ ≤ 1\nhrδ : (1 + ↑δ + I * ↑t).re = 1 + δ\nhrδ2 : (1 + ↑δ + 2 * I * ↑t).re = 1 + δ\nhnδ : ‖1 + ↑δ + I * ↑t‖ + 2 ≤ 4 * (|t| + 2)\nhnδ2 : ‖1 + ↑δ + 2 * I * ↑t‖ + 2 ≤ 4 * (|t| + 2)\nhn : ‖1 + ↑δ‖ + 2 ≤ 4 * (|t| + 2)\n⊢ False\nfailed\nOMASubmission_1443361.lean:5343:17: error(lean.unknownIdentifier): Unknown identifier `b0W`\nOMASubmission_1443361.lean:5388:27: error(lean.unknownIdentifier): Unknown identifier `b0V`\nOMASubmission_1443361.lean:5388:9: error: Tactic `rcases` failed: `x✝ : ?m.69` is not an inductive datatype\nOMASubmission_1443361.lean:5427:50: error(lean.unknownIdentifier): Unknown constant `Graph.re`\n\nNote: Inferred this name from the expected resulting type of `.re`:\n  Graph ?m.21 ?m.22\nOMASubmission_1443361.lean:5437:42: error: maximum number of errors (100; from option `maxErrors`) reached, exiting"
+}
