@@ -1,0 +1,22 @@
+{
+ "id": "20261128-155125-138100-11979",
+ "status": "done",
+ "host": "DESKTOP-SMEVJ4K/WSL-Ubuntu",
+ "base": "636b017ddb48593f33467627b76ae261ed8cb966",
+ "file": "proofs/Erdos1057.erdos_1057.variants.agp_infinite.lean",
+ "started": "2026-12-04 15:57:45 CST",
+ "finished": "2026-12-04 16:00:54 CST",
+ "rc": "1",
+ "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+ "fc": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+ "oma_head": "636b017ddb48593f33467627b76ae261ed8cb966",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "axioms": [
+  "propext",
+  "sorryAx",
+  "Classical.choice",
+  "Quot.sound"
+ ],
+ "log_tail": "OMASubmission_1526904.lean:490:8: error(lean.unknownIdentifier): Unknown identifier `unknown_agp_analytic_input`\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+}
