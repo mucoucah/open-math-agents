@@ -1,0 +1,22 @@
+{
+ "id": "20261202-104651-1634906-25604",
+ "status": "done",
+ "host": "DESKTOP-SMEVJ4K/WSL-Ubuntu",
+ "base": "273b098c26d2066ce7d6f31d42f0e9305a1008a2",
+ "file": "statements/mo-195683.lean",
+ "started": "2026-12-05 10:49:58 CST",
+ "finished": "2026-12-05 10:52:01 CST",
+ "rc": "1",
+ "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+ "fc": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+ "oma_head": "273b098c26d2066ce7d6f31d42f0e9305a1008a2",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "axioms": [
+  "propext",
+  "sorryAx",
+  "Classical.choice",
+  "Quot.sound"
+ ],
+ "log_tail": "OMASubmission_2150014.lean:38:20: error(lean.synthInstanceFailed): failed to synthesize instance of type class\n  Zero (Subgroup G)\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.\nOMASubmission_2150014.lean:40:8: warning: declaration uses `sorry`\nOMA_AUDIT_eb871d70cd6ff46c9789a30c0f3e3b7a\n'OMA.S_mo_195683.main' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+}
