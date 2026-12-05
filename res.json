@@ -1,0 +1,21 @@
+{
+ "id": "20261128-173149-787126-23589",
+ "status": "done",
+ "host": "DESKTOP-SMEVJ4K/WSL-Ubuntu",
+ "base": "ad832c9633d6e3ffd2dc17eb4d591c8f15e5b6dc",
+ "file": "proofs/Erdos142.erdos_142.variants.lower.R1.H2.R5.H2.lean",
+ "started": "2026-12-04 18:12:35 CST",
+ "finished": "2026-12-04 18:17:58 CST",
+ "rc": "0",
+ "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+ "fc": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+ "oma_head": "ad832c9633d6e3ffd2dc17eb4d591c8f15e5b6dc",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "axioms": [
+  "propext",
+  "Classical.choice",
+  "Quot.sound"
+ ],
+ "log_tail": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+}
