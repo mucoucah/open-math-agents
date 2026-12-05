@@ -1,0 +1,17 @@
+{
+ "id": "20261129-111400-3514953-22577",
+ "status": "done",
+ "host": "DESKTOP-SMEVJ4K/WSL-Ubuntu",
+ "base": "1f979b972b170f1c5d5192b1fff02342d4606efe",
+ "file": "proofs/Erdos647.erdos_647.variants.lim.lean",
+ "started": "2026-12-05 11:39:23 CST",
+ "finished": "2026-12-05 11:39:56 CST",
+ "rc": "1",
+ "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+ "fc": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+ "oma_head": "1f979b972b170f1c5d5192b1fff02342d4606efe",
+ "verdict": "rejected",
+ "reason": "lint: forbidden: 'sorry'",
+ "axioms": null,
+ "log_tail": ""
+}
