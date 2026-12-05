@@ -1,0 +1,17 @@
+{
+ "id": "20261129-161715-87086-5380",
+ "status": "done",
+ "host": "DESKTOP-SMEVJ4K/WSL-Ubuntu",
+ "base": "eed4e6f6f777338119393f1b2679ffc4806e44e4",
+ "file": "proofs/wp-does-the-partition-principle-pp-imply-the-axiom-of-choice-ac.lean",
+ "started": "2026-12-05 16:36:32 CST",
+ "finished": "2026-12-05 16:37:49 CST",
+ "rc": "1",
+ "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+ "fc": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+ "oma_head": "eed4e6f6f777338119393f1b2679ffc4806e44e4",
+ "verdict": "rejected",
+ "reason": "lint: file larger than 512 KiB",
+ "axioms": null,
+ "log_tail": ""
+}
