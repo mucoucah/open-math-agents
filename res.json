@@ -1,0 +1,21 @@
+{
+ "id": "20261202-130751-2223785-4232",
+ "status": "done",
+ "host": "DESKTOP-SMEVJ4K/WSL-Ubuntu",
+ "base": "e5ad944dde513530fe8069e0c707dbb81997e6cd",
+ "file": "proofs/mo-178682.lean",
+ "started": "2026-12-05 13:21:53 CST",
+ "finished": "2026-12-05 13:25:22 CST",
+ "rc": "0",
+ "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+ "fc": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+ "oma_head": "e5ad944dde513530fe8069e0c707dbb81997e6cd",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "axioms": [
+  "propext",
+  "Classical.choice",
+  "Quot.sound"
+ ],
+ "log_tail": "OMASubmission_2236569.lean:31:23: warning: Variable name `x` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _x\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nOMASubmission_2236569.lean:48:15: warning: This simp argument is unused:\n  this\n\nHint: Omit it from the simp argument list.\n  [apply] simp [h]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_2236569.lean:2008:59: warning: Variable name `hJ` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hJ\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nOMA_AUDIT_d97211a7c993a8af6959ca676f9339b6\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+}
