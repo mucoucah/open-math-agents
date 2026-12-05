@@ -1,0 +1,21 @@
+{
+ "id": "20261202-105810-1652405-30040",
+ "status": "done",
+ "host": "DESKTOP-SMEVJ4K/WSL-Ubuntu",
+ "base": "273b098c26d2066ce7d6f31d42f0e9305a1008a2",
+ "file": "proofs/mo-221704.lean",
+ "started": "2026-12-05 11:02:18 CST",
+ "finished": "2026-12-05 11:04:47 CST",
+ "rc": "0",
+ "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+ "fc": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+ "oma_head": "273b098c26d2066ce7d6f31d42f0e9305a1008a2",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "axioms": [
+  "propext",
+  "Classical.choice",
+  "Quot.sound"
+ ],
+ "log_tail": "OMA_AUDIT_eab61d03c2351a652256c9ede9142fb1\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+}
