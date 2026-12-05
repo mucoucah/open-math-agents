@@ -1,0 +1,17 @@
+{
+ "id": "20261129-043428-1566165-25747",
+ "status": "done",
+ "host": "DESKTOP-SMEVJ4K/WSL-Ubuntu",
+ "base": "045d6496bd1046e8047440e7410a0ebe4b66a234",
+ "file": "proofs/riemannZeta.simple_prop_lt.lean",
+ "started": "2026-12-05 04:38:22 CST",
+ "finished": "2026-12-05 04:39:04 CST",
+ "rc": "1",
+ "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+ "fc": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+ "oma_head": "045d6496bd1046e8047440e7410a0ebe4b66a234",
+ "verdict": "rejected",
+ "reason": "lint: first line must be: import FormalConjectures.Paper.RiemannZetaZeros; must contain exactly one `theorem OMA.solution : type_of% @riemannZeta.simple_prop_lt := ...` or `theorem OMA.disproof : ¬ (type_of% @riemannZeta.simple_prop_lt) := ...`, and no other mention of them",
+ "axioms": null,
+ "log_tail": ""
+}
