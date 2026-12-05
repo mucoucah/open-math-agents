@@ -1,0 +1,17 @@
+{
+ "id": "20261129-163646-170236-24122",
+ "status": "done",
+ "host": "DESKTOP-SMEVJ4K/WSL-Ubuntu",
+ "base": "a0fdbb364a59ffe7d1f9d5a7c1c762e8e6ae8c57",
+ "file": "proofs/wp-finite-lattice-representation-problem.lean",
+ "started": "2026-12-05 16:56:09 CST",
+ "finished": "2026-12-05 16:56:42 CST",
+ "rc": "1",
+ "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+ "fc": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+ "oma_head": "a0fdbb364a59ffe7d1f9d5a7c1c762e8e6ae8c57",
+ "verdict": "rejected",
+ "reason": "lint: forbidden: 'sorry'",
+ "axioms": null,
+ "log_tail": ""
+}
