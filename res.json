@@ -1,0 +1,21 @@
+{
+ "id": "20261129-131914-3853137-18396",
+ "status": "done",
+ "host": "DESKTOP-SMEVJ4K/WSL-Ubuntu",
+ "base": "00e03ea05e31657501c1a8ca275daf5fbbcdfb3e",
+ "file": "proofs/mo-79879.lean",
+ "started": "2026-12-05 13:44:20 CST",
+ "finished": "2026-12-05 13:47:06 CST",
+ "rc": "0",
+ "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+ "fc": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+ "oma_head": "00e03ea05e31657501c1a8ca275daf5fbbcdfb3e",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "axioms": [
+  "propext",
+  "Classical.choice",
+  "Quot.sound"
+ ],
+ "log_tail": "OMASubmission_2244436.lean:2551:52: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\nOMASubmission_2244436.lean:2608:8: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\nOMASubmission_2244436.lean:3097:0: warning: automatically included section variable(s) unused in theorem `MO79879.isSG_univ`:\n  [DecidableEq G]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [DecidableEq G] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\nOMASubmission_2244436.lean:3136:2: warning: Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nOMASubmission_2244436.lean:3845:2: warning: Try this: \n  haveI̵\n\nThe goal is a proposition, so `have` is preferred over `haveI`.\nThe difference between `have` and `haveI` is that `haveI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+}
