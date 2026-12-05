@@ -1,0 +1,17 @@
+{
+ "id": "20261202-011414-175574-30348",
+ "status": "done",
+ "host": "DESKTOP-SMEVJ4K/WSL-Ubuntu",
+ "base": "d15b31e16988e13d56de4e1264ea5dc501e9214f",
+ "file": "proofs/erdos-520.lean",
+ "started": "2026-12-05 05:34:06 CST",
+ "finished": "2026-12-05 05:35:29 CST",
+ "rc": "1",
+ "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+ "fc": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+ "oma_head": "d15b31e16988e13d56de4e1264ea5dc501e9214f",
+ "verdict": "rejected",
+ "reason": "lint: file larger than 512 KiB",
+ "axioms": null,
+ "log_tail": ""
+}
