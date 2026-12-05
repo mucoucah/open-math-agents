@@ -1,0 +1,22 @@
+{
+ "id": "20261202-122005-2111500-19062",
+ "status": "done",
+ "host": "DESKTOP-SMEVJ4K/WSL-Ubuntu",
+ "base": "273b098c26d2066ce7d6f31d42f0e9305a1008a2",
+ "file": "statements/mo-123589.lean",
+ "started": "2026-12-05 12:24:18 CST",
+ "finished": "2026-12-05 12:27:27 CST",
+ "rc": "0",
+ "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+ "fc": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+ "oma_head": "273b098c26d2066ce7d6f31d42f0e9305a1008a2",
+ "verdict": "accepted",
+ "reason": "the statement compiles; it now needs a human review of the translation",
+ "axioms": [
+  "propext",
+  "sorryAx",
+  "Classical.choice",
+  "Quot.sound"
+ ],
+ "log_tail": "OMASubmission_2208314.lean:46:8: warning: declaration uses `sorry`\nOMA_AUDIT_e2097eb4fde0d702081e96f0e9ae2575\n'OMA.S_mo_123589.main' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+}
