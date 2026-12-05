@@ -1,0 +1,22 @@
+{
+ "id": "20261202-102053-1515871-3984",
+ "status": "done",
+ "host": "DESKTOP-SMEVJ4K/WSL-Ubuntu",
+ "base": "273b098c26d2066ce7d6f31d42f0e9305a1008a2",
+ "file": "statements/mo-301500.lean",
+ "started": "2026-12-05 10:37:46 CST",
+ "finished": "2026-12-05 10:39:51 CST",
+ "rc": "1",
+ "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+ "fc": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+ "oma_head": "273b098c26d2066ce7d6f31d42f0e9305a1008a2",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "axioms": [
+  "propext",
+  "sorryAx",
+  "Classical.choice",
+  "Quot.sound"
+ ],
+ "log_tail": "OMASubmission_2145651.lean:40:14: error(lean.synthInstanceFailed): failed to synthesize instance of type class\n  HasSubset (Ideal (MvPolynomial (Fin n) ℚ))\n\nHint: Type class instance resolution failures can be inspected with the `set_option trace.Meta.synthInstance true` command.\nOMA_AUDIT_02f158c898ec4c6d44038a77f7f1ca39\n'OMA.S_mo_301500.main' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+}
