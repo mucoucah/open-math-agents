@@ -1,0 +1,17 @@
+{
+ "id": "20261203-144616-2911679-28892",
+ "status": "done",
+ "host": "DESKTOP-SMEVJ4K/WSL-Ubuntu",
+ "base": "7cdc4d47b3a3acde714bf777f281f0e6239d3e63",
+ "file": "proofs/CramerConjecture.cramer_conjecture.variants.baker_harman_pintz.lean",
+ "started": "2026-12-06 14:49:24 CST",
+ "finished": "2026-12-06 14:51:00 CST",
+ "rc": "1",
+ "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+ "fc": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+ "oma_head": "7cdc4d47b3a3acde714bf777f281f0e6239d3e63",
+ "verdict": "rejected",
+ "reason": "lint: forbidden: 'sorry'",
+ "axioms": null,
+ "log_tail": ""
+}
