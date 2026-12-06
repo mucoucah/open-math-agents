@@ -1,0 +1,17 @@
+{
+ "id": "fin-20261202-212707-965025-32091",
+ "status": "done",
+ "host": "DESKTOP-SMEVJ4K/WSL-Ubuntu",
+ "base": "4c73b2d46928c3076c35e42ab2781fb9ff6bde78",
+ "file": "reductions/InscribedSquare.inscribed_square_problem.R3.lean",
+ "started": "2026-12-05 21:33:23 CST",
+ "finished": "2026-12-05 21:34:03 CST",
+ "rc": "1",
+ "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+ "fc": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+ "oma_head": "4c73b2d46928c3076c35e42ab2781fb9ff6bde78",
+ "verdict": "rejected",
+ "reason": "lint: forbidden: 'sorry'; two hypotheses are identical",
+ "axioms": null,
+ "log_tail": ""
+}
