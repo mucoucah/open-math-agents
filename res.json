@@ -1,0 +1,21 @@
+{
+ "id": "20261129-211534-806326-30646",
+ "status": "done",
+ "host": "DESKTOP-SMEVJ4K/WSL-Ubuntu",
+ "base": "1b236d34e60579152641e6b14d061df2e1baaa47",
+ "file": "proofs/wp-turan-s-brick-factory-problem.lean",
+ "started": "2026-12-05 21:34:13 CST",
+ "finished": "2026-12-05 21:36:57 CST",
+ "rc": "0",
+ "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+ "fc": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+ "oma_head": "1b236d34e60579152641e6b14d061df2e1baaa47",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "axioms": [
+  "propext",
+  "Classical.choice",
+  "Quot.sound"
+ ],
+ "log_tail": "push_neg` has been deprecated. Prefer using `push Not` instead.\nIf you'd rather continue using `push_neg` in your project, you can implement it as follows:\n```\nopen Lean.Parser.Tactic in\nmacro \"push_neg\" cfg:optConfig loc:(location)? : tactic =>\n  `(tactic| push $cfg:optConfig Not $[$loc]?)\n```\nOMASubmission_2537805.lean:9156:12: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nOMASubmission_2537805.lean:9156:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nOMASubmission_2537805.lean:9411:59: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\nOMASubmission_2537805.lean:9413:59: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead\nOMASubmission_2537805.lean:9429:60: warning: Variable name `hD` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _hD\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nOMASubmission_2537805.lean:9495:53: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+}
