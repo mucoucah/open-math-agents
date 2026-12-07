@@ -1,0 +1,22 @@
+{
+ "id": "20261128-171542-746994-9640",
+ "status": "done",
+ "host": "DESKTOP-SMEVJ4K/WSL-Ubuntu",
+ "base": "67fe7a2de3d9e42804f247e0d5374a46623d0753",
+ "file": "proofs/wp-aec.lean",
+ "started": "2026-12-07 17:31:38 CST",
+ "finished": "2026-12-07 17:35:03 CST",
+ "rc": "1",
+ "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+ "fc": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+ "oma_head": "67fe7a2de3d9e42804f247e0d5374a46623d0753",
+ "verdict": "rejected",
+ "reason": "does not compile",
+ "axioms": [
+  "propext",
+  "sorryAx",
+  "Classical.choice",
+  "Quot.sound"
+ ],
+ "log_tail": " : FirstOrder.Language) (K : AEC L),\n    K.LSLe lam → ∃ μ, (∃ κ, μ < κ ∧ K.Categorical κ) → ∀ (κ : Cardinal.{w}), μ < κ → K.Categorical κ\nIdx : Type w := (c : CanonSpec lam) × SmallTrace lam (canonLang c)\nμOf : Idx → Cardinal.{w} := fun idx => sorry\nL : FirstOrder.Language\nK : AEC L\nhLS : K.LSLe lam\nκ₀ : Cardinal.{w}\nhκ₀_gt : sum μOf < κ₀\nhcat₀ : K.Categorical κ₀\nκ : Cardinal.{w}\nhκ_gt : sum μOf < κ\nc : CanonSpec lam\neL : LangEquiv L (canonLang c)\nK' : AEC (canonLang c) := transportAEC eL K\nhLS' : K'.LSLe lam\nidx : Idx := ⟨c, smallTraceOf lam K'⟩\nhex : ∃ K₀, K₀.LSLe lam ∧ smallTraceOf lam K₀ = idx.snd\nK₀ : AEC (canonLang idx.fst) := Classical.choose hex\nhK₀_spec : (Classical.choose hex).LSLe lam ∧ smallTraceOf lam (Classical.choose hex) = idx.snd\nhmem_iff : ∀ (N : Type w) [inst : (canonLang c).Structure N], K'.mem N ↔ K₀.mem N\nhμ_le : μOf idx ≤ sum μOf\n⊢ sorry () = Classical.choose ⋯\nOMASubmission_1464457.lean:751:17: warning: This simp argument is unused:\n  hex\n\nHint: Omit it from the simp argument list.\n  [apply] simp [μOf, K₀]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_1464457.lean:767:10: error: don't know how to synthesize placeholder\ncontext:\nlam : Cardinal.{u_1}\nhlam : ¬lam < Cardinal.aleph0\nL : FirstOrder.Language\nK : S_wp_aec.AEC L\nhLS : K.LSLe lam\n⊢ ∃ μ, (∃ κ, μ < κ ∧ K.Categorical κ) → ∀ (κ : Cardinal.{u_1}), μ < κ → K.Categorical κ\n'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+}
