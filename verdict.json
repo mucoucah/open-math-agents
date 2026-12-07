@@ -1,0 +1,1 @@
+{"file": "proofs/zz-ltscheck-noop-20261201.lean", "type": "step", "problem": "zz-ltscheck-noop-20261201", "ok": false, "errors": ["unknown problem or step id zz-ltscheck-noop-20261201"], "verdict": "rejected", "reason": "lint: unknown problem or step id zz-ltscheck-noop-20261201", "log": ""}

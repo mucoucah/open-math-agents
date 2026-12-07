@@ -1,0 +1,17 @@
+{
+ "id": "20261201-041428-2431050-28851",
+ "status": "done",
+ "host": "DESKTOP-SMEVJ4K/WSL-Ubuntu",
+ "base": "c0a4cf94aaa9a64621e583a58b4ba758c28ee91b",
+ "file": "proofs/zz-ltscheck-noop-20261201.lean",
+ "started": "2026-12-07 04:23:34 CST",
+ "finished": "2026-12-07 04:28:40 CST",
+ "rc": "1",
+ "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+ "fc": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+ "oma_head": "c0a4cf94aaa9a64621e583a58b4ba758c28ee91b",
+ "verdict": "rejected",
+ "reason": "lint: unknown problem or step id zz-ltscheck-noop-20261201",
+ "axioms": null,
+ "log_tail": ""
+}
