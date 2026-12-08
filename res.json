@@ -1,0 +1,17 @@
+{
+ "id": "20261128-230401-625002-6487",
+ "status": "done",
+ "host": "DESKTOP-SMEVJ4K/WSL-Ubuntu",
+ "base": "922eda9124fdbdcbaeee1a2553f57b60938acf7a",
+ "file": "proofs/opg-the-crossing-number-of-the-complete-bipartite-graph.lean",
+ "started": "2026-12-08 00:20:50 CST",
+ "finished": "2026-12-08 00:27:37 CST",
+ "rc": "1",
+ "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+ "fc": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+ "oma_head": "922eda9124fdbdcbaeee1a2553f57b60938acf7a",
+ "verdict": "rejected",
+ "reason": "lint: forbidden: 'sorry'",
+ "axioms": null,
+ "log_tail": ""
+}
