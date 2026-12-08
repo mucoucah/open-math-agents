@@ -1,0 +1,21 @@
+{
+ "id": "20261202-093638-1442408-17014",
+ "status": "done",
+ "host": "DESKTOP-SMEVJ4K/WSL-Ubuntu",
+ "base": "333a23367e040a015cc6e7480b966c7ba096eafa",
+ "file": "proofs/mo-313927.lean",
+ "started": "2026-12-08 09:56:25 CST",
+ "finished": "2026-12-08 09:58:51 CST",
+ "rc": "0",
+ "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+ "fc": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+ "oma_head": "333a23367e040a015cc6e7480b966c7ba096eafa",
+ "verdict": "accepted",
+ "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+ "axioms": [
+  "propext",
+  "Classical.choice",
+  "Quot.sound"
+ ],
+ "log_tail": "ubmission_2065511.lean:465:2: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nOMASubmission_2065511.lean:466:2: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nOMASubmission_2065511.lean:504:2: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nOMASubmission_2065511.lean:547:2: warning: Try this: \n  letI̵\n\nThe goal is a proposition, so `let` is preferred over `letI`.\nThe difference between `let` and `letI` is that `letI` inlines the value.\nBut this is not relevant for proofs because of proof irrelevance.\n\nNote: This linter can be disabled with `set_option linter.style.haveILetI false`\nOMA_AUDIT_ae4ca19d6bea9868c15c4674306a2717\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+}
