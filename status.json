@@ -1,0 +1,14 @@
+{
+ "host": "DESKTOP-SMEVJ4K/WSL-Ubuntu hvloop",
+ "pid": 1351811,
+ "t": 1797031763,
+ "at": "2026-12-11 17:29:23 CST",
+ "cap": 2,
+ "relay_active": 0,
+ "running": 0,
+ "done": 656,
+ "remaining": 45,
+ "pending_push": 0,
+ "rows_per_hour_1h": 14,
+ "paused": false
+}
